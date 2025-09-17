@@ -1,7 +1,7 @@
 def main():
-    print('My first git program')
-    print('And I change code every day')
-    print('The third line')
-    print('Unknown writes here')
+    print('Гильмитдинов Айдар')
+    print('ИВТ-ИВС-202Б, Первая подгруппа')
+    print('17.09.2025')
+    print('Владимирский централ - ветер северный')
 if __name__ == '__main__':
     main()
